@@ -1,0 +1,74 @@
+:host {
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.header {
+  width: 100%;
+  background: #0f172a;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.header li,
+a {
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #cbd5f5;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  color: #38bdf8;
+}
+
+.btn-contacto {
+  padding: 8px;
+  background: #38bdf8;
+  color: #0f172a;
+  text-decoration: none;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-contacto:hover {
+  background: #0ea5e9;
+  color: #fff;
+box-shadow: 0px 1px 19px 0px rgba(84,150,227,0.75);
+-webkit-box-shadow: 0px 1px 19px 0px rgba(84,150,227,0.75);
+-moz-box-shadow: 0px 1px 19px 0px rgba(84,150,227,0.75);
+}
