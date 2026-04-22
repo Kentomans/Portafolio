@@ -1,0 +1,60 @@
+.logo {
+  color: #000000 !important;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.nav-menu .nav-link {
+  color: #4e4e4e !important;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: 0.3s;
+  padding: 8px 12px;
+}
+
+.nav-menu .nav-link:hover,
+.nav-menu .nav-link.active {
+  color: rgba(84,150,227,0.75) !important;
+}
+
+.btn-contacto {
+  padding: 8px 25px;
+  background: #38bdf8;
+  color: #0f172a !important; 
+  text-decoration: none;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.3s;
+  display: inline-block;
+  text-align: center;
+  border: none;
+}
+
+.btn-contacto:hover {
+  background: #0ea5e9;
+  color: #fff !important;
+  box-shadow: 0px 1px 19px -3px rgba(84,150,227,0.75);
+  -webkit-box-shadow: 0px 1px 19px -3px rgba(84,150,227,0.75);
+  -moz-box-shadow: 0px 1px 19px -3px rgba(84,150,227,0.75);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: #ffffff;
+    margin: 0 -1rem; 
+    padding: 20px;
+    border-radius: 0 0 15px 15px;
+  }
+
+  .nav-menu {
+    padding: 10px 0;
+    text-align: center;
+  }
+  
+  .btn-contacto {
+    width: 80%; 
+    margin: 10px auto 20px;
+  }
+}
